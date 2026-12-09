@@ -41,7 +41,7 @@ jobs:
       FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
     steps:
       - name: Checkout trusted branch
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.target == 'production' && 'Master' || 'Staging' }}
       - name: Authenticate using Workload Identity Federation

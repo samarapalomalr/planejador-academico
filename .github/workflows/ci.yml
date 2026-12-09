@@ -22,7 +22,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Setup Node.js
         uses: actions/setup-node@v5
         with:
@@ -53,7 +53,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Build C++ test image
         run: docker compose -f compose.test.yml build backend-test
       - name: C++ HTTP smoke tests
@@ -68,7 +68,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Build Docker test image
         run: docker compose -f compose.test.yml build frontend
       - name: Lint
@@ -89,7 +89,7 @@ jobs:
     timeout-minutes: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Build Firebase and frontend images
         run: docker compose -f compose.test.yml build firebase frontend
       - name: Firestore security rules tests
@@ -107,7 +107,7 @@ jobs:
     timeout-minutes: 35
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
       - name: Build backend, Firebase, web and Playwright images
         run: docker compose -f compose.test.yml build backend firebase web playwright
       - name: Browser E2E against Firebase emulators
