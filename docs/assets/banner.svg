@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0010"/><stop offset=".55" stop-color="#710029"/><stop offset="1" stop-color="#1a0a2e"/></linearGradient>
+<linearGradient id="pb" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<style>
+text{font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif}
+.t{font-size:58px;font-weight:800;fill:#fff}
+.s{font-size:22px;fill:#fbcfe8}
+.m{font-size:16px;fill:#fff;fill-opacity:.75;letter-spacing:.5px}
+.d{font-size:13px;font-weight:700;fill:#fff;fill-opacity:.7}
+.b{font-size:13px;font-weight:700;fill:#1a0010}
+.p{font-size:14px;font-weight:600;fill:#fff}
+</style>
+</defs>
+<rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+<circle cx="1180" cy="40" r="180" fill="#a78bfa" fill-opacity=".12"/>
+<circle cx="80" cy="400" r="160" fill="#f472b6" fill-opacity=".10"/>
+<text x="70" y="96" class="m">BCC323 · ENGENHARIA DE SOFTWARE II · UFOP</text>
+<text x="70" y="168" class="t">Planejador</text>
+<text x="70" y="232" class="t">Acadêmico</text>
+<text x="70" y="278" class="s">Monte sua grade sem conflitos de horário,</text>
+<text x="70" y="306" class="s">respeitando os pré-requisitos.</text>
+<g transform="translate(70,340)">
+ <text x="0" y="0" class="p">Progresso do curso</text>
+ <rect x="0" y="12" width="420" height="14" rx="7" fill="#fff" fill-opacity=".15"/>
+ <rect x="0" y="12" width="0" height="14" rx="7" fill="url(#pb)"><animate attributeName="width" from="0" to="260" begin="0.3s" dur="1.6s" fill="freeze"/></rect>
+ <text x="430" y="25" class="p">62%</text>
+</g>
+<rect x="680" y="50" width="530" height="268" rx="18" fill="#000" fill-opacity=".25" stroke="#fff" stroke-opacity=".12"/>
+<text x="749.0" y="80" text-anchor="middle" class="d">SEG</text><text x="847.0" y="80" text-anchor="middle" class="d">TER</text><text x="945.0" y="80" text-anchor="middle" class="d">QUA</text><text x="1043.0" y="80" text-anchor="middle" class="d">QUI</text><text x="1141.0" y="80" text-anchor="middle" class="d">SEX</text><line x1="700" y1="92" x2="1190" y2="92" stroke="#ffffff" stroke-opacity=".08"/><line x1="700" y1="132" x2="1190" y2="132" stroke="#ffffff" stroke-opacity=".08"/><line x1="700" y1="172" x2="1190" y2="172" stroke="#ffffff" stroke-opacity=".08"/><line x1="700" y1="212" x2="1190" y2="212" stroke="#ffffff" stroke-opacity=".08"/><line x1="700" y1="252" x2="1190" y2="252" stroke="#ffffff" stroke-opacity=".08"/><line x1="700" y1="292" x2="1190" y2="292" stroke="#ffffff" stroke-opacity=".08"/><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.20s" dur="0.4s" fill="freeze"/><rect x="705" y="96" width="88" height="72" rx="8" fill="#f472b6" fill-opacity=".9"/><text x="715" y="116" class="b">BCC201</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.4s" fill="freeze"/><rect x="705" y="216" width="88" height="72" rx="8" fill="#60a5fa" fill-opacity=".9"/><text x="715" y="236" class="b">MTM122</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur="0.4s" fill="freeze"/><rect x="803" y="136" width="88" height="72" rx="8" fill="#a78bfa" fill-opacity=".9"/><text x="813" y="156" class="b">BCC202</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.4s" fill="freeze"/><rect x="803" y="256" width="88" height="32" rx="8" fill="#34d399" fill-opacity=".9"/><text x="813" y="276" class="b">BCC263</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.80s" dur="0.4s" fill="freeze"/><rect x="901" y="96" width="88" height="72" rx="8" fill="#f472b6" fill-opacity=".9"/><text x="911" y="116" class="b">BCC201</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.4s" fill="freeze"/><rect x="901" y="216" width="88" height="72" rx="8" fill="#fbbf24" fill-opacity=".9"/><text x="911" y="236" class="b">BCC325</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.10s" dur="0.4s" fill="freeze"/><rect x="999" y="136" width="88" height="72" rx="8" fill="#a78bfa" fill-opacity=".9"/><text x="1009" y="156" class="b">BCC202</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.25s" dur="0.4s" fill="freeze"/><rect x="999" y="256" width="88" height="32" rx="8" fill="#34d399" fill-opacity=".9"/><text x="1009" y="276" class="b">BCC263</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.4s" fill="freeze"/><rect x="1097" y="176" width="88" height="72" rx="8" fill="#60a5fa" fill-opacity=".9"/><text x="1107" y="196" class="b">MTM122</text></g>
+</svg>

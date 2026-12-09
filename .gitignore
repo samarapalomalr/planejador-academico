@@ -19,3 +19,9 @@ __pycache__/
 .tools/
 .firebase-data/
 .vs/
+
+# Arquivos temporários e documentação gerada (Doxygen)
+tmp/
+output/
+docs/html/
+docs/latex/
