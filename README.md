@@ -19,6 +19,13 @@
 
 ---
 
+## 🎬 Demonstração
+
+<p align="center">
+  <img src="docs/assets/planejador-demo.gif" alt="Demonstração do Planejador Acadêmico" width="100%"/>
+</p>
+<p align="center"><a href="docs/assets/planejador-demo.mp4">▶ Ver o vídeo completo</a></p>
+
 ## 🎯 O problema
 
 Montar a grade do semestre é trabalhoso: é preciso conferir pré-requisitos, evitar choques de horário e acompanhar quanto do curso já foi concluído. O **Planejador Acadêmico** reúne tudo isso em um só lugar, para **alunos** e **coordenadores de curso**.
